@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: media-portal-cms
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/media_portal}
+    username: ${DB_USER:media_portal}
+    password: ${DB_PASSWORD:media_portal}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
