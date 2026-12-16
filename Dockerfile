@@ -1,10 +1,8 @@
-FROM eclipse-temurin:21-jdk AS build
+FROM maven:3.9.14-eclipse-temurin-21 AS build
 WORKDIR /workspace
-COPY .mvn .mvn
-COPY --chmod=755 mvnw ./mvnw
 COPY pom.xml ./
 COPY src src
-RUN ./mvnw -B -ntp -Dmaven.test.skip=true package
+RUN mvn -B -ntp -Dmaven.test.skip=true package
 
 FROM eclipse-temurin:21-jre
 WORKDIR /app

@@ -45,7 +45,7 @@ API возвращает `400 Bad Request` для некорректного з�
 
 ## Тесты
 
-Для запуска тестов нужен JDK 21. Maven Wrapper скачивает нужную версию Maven.
+Для запуска тестов нужен JDK 21. Maven Wrapper скачивает нужную версию Maven. В Linux и macOS для работы с архивом Maven понадобится `unzip`.
 
 | Проверка | Windows PowerShell | Linux или macOS |
 | --- | --- | --- |
